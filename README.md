@@ -18,7 +18,7 @@
 
 ### What's new in 2.3
 
-- **A messenger in the island:** pick your @id on the site, find friends and chat live; photos, files, reactions and emoji, all end-to-end encrypted
+- **A messenger in the island:** pick your `@id` on the site, find friends and chat live; photos, files, reactions and emoji, all end-to-end encrypted
 - **Game Mode:** when a game fills the screen, Ari powers up and the island shows FPS, CPU, GPU and temperature beside him; a hotkey opens a tool overlay, and nothing pops up while you play
 - **A real FPS counter,** read the way Xbox Game Bar reads it, and CPU and GPU numbers that match Task Manager
 - **A calm new entrance** with its own soundtrack, and numbers in the size and colour you pick
