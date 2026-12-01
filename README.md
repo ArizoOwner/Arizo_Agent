@@ -16,15 +16,17 @@
 
 <div>
 
-### What's new in 2.3
+### What's new in 2.4
 
+- **Your PC in your pocket:** the phone is the PC's touchpad and keyboard, shows its Windows notifications and your messenger, and tells Ari what to do by voice
+- **Arizo for your phone:** an app to install from [the site](https://arizoagent.arizoteam.ir/pwa/): your account, your computers, support, and one touch to each feature
 - **A messenger in the island:** pick your `@id` on the site, find friends and chat live; photos, files, reactions and emoji, all end-to-end encrypted
 - **Game Mode:** when a game fills the screen, Ari powers up and the island shows FPS, CPU, GPU and temperature beside him; a hotkey opens a tool overlay, and nothing pops up while you play
 - **A real FPS counter,** read the way Xbox Game Bar reads it, and CPU and GPU numbers that match Task Manager
 - **A calm new entrance** with its own soundtrack, and numbers in the size and colour you pick
 - **Your account, everywhere:** e-mail or Google, free days, then a plan paid in TON
 
-[**Download 2.3.0 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
+[**Download 2.4.0 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 
 </div>
 
