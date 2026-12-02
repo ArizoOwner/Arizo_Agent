@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.4.3 — 2026-12-02 · Claude's own controls, on the phone
+
+- **Model, effort and mode, in plain sight.** Every Claude Code chat on the phone now shows three
+  clear controls at the top: the model, how hard it works, and its mode. They fit any screen, from
+  a small phone to a wide one.
+- **Ultracode.** Effort now shows the level really in use, and offers Ultracode after the usual
+  levels where Claude has it.
+- **All of Claude's modes.** Auto, Manual, Accept edits, Plan and Bypass permissions, named and
+  explained as in Claude's own menu.
+- **Easier to read.** Text in the Bridge is now the app's normal text colour; lilac is kept for
+  what is chosen or pressed.
+- **Support chat.** The message box sits at the foot of the screen, with the conversation above
+  it, and a chat opens at its newest message.
+- **Scanning the code.** Fixed a case where a fresh code was refused as "already used".
+
 ## 2.4.2 — 2026-12-02 · One app on the phone
 
 - **The Bridge is the phone app.** With "from far away" on, the island's code now opens the Arizo
