@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.4.1 — 2026-12-02 · The Bridge, inside the phone app
+
+- **The Bridge lives in the phone app.** Scan the island's code in the app and the whole Bridge
+  opens right there: remote, messenger, notifications, voice, files and clipboard. No other
+  address opens, on home Wi-Fi or from far away.
+- **Home Wi-Fi from the app.** Your PC now answers the installed app directly on your home
+  network. Chrome on Android asks once to let the app reach devices on your network; on an iPhone
+  the app connects from far away instead.
+- **A scanner that reads the island.** The app's camera fills the screen with a frame to aim at,
+  and reads the island's code on phones whose browser has no reader of its own.
+- **A smoother app.** The app no longer redraws every pane when the phone moves.
+
 ## 2.4.0 — 2026-12-02 · Your PC in your pocket
 
 - **Touch remote.** The phone page's Remote tab is your PC's touchpad and keyboard: one finger
