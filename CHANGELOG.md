@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.4.2 — 2026-12-02 · One app on the phone
+
+- **The Bridge is the phone app.** With "from far away" on, the island's code now opens the Arizo
+  phone app itself. The old separate panel no longer comes up: remote, messenger, notifications,
+  voice, files and clipboard are screens of the app, under its own island and over its own bar.
+- **Remote from the app's bar.** After one scan, the Remote button and every tile on the home
+  screen open the right part of the Bridge, and keep working when you open the app again.
+- **A steadier link.** Leaving the Bridge and coming back no longer makes the link drop and
+  return.
+- **A lighter app.** The app stops redrawing the screen while nothing is moving, so it scrolls
+  smoothly on a phone.
+- **The site moves with you.** The phone-app part of the site now plays as you scroll.
+
 ## 2.4.1 — 2026-12-02 · The Bridge, inside the phone app
 
 - **The Bridge lives in the phone app.** Scan the island's code in the app and the whole Bridge
