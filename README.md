@@ -26,7 +26,7 @@
 - **A calm new entrance** with its own soundtrack, and numbers in the size and colour you pick
 - **Your account, everywhere:** e-mail or Google, free days, then a plan paid in TON
 
-[**Download 2.4.4 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
+[**Download 2.4.5 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 
 </div>
 

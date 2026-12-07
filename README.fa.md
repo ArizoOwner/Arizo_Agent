@@ -26,7 +26,7 @@
 - **ورودی آرام و تازه** با موسیقی مخصوص خودش، و اعدادی با اندازه و رنگ دلخواه
 - **حساب شما، همه‌جا:** با ایمیل یا گوگل، روزهای رایگان، بعد اشتراک با پرداخت TON
 
-[**دانلود ۲٫۴٫۴ ←**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
+[**دانلود ۲٫۴٫۵ ←**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 
 </div>
 

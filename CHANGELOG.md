@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.4.5 — 2026-12-07 · Signing in works again
+
+- **2.4.4 could not reach the service.** That build was made without the service's address, so the
+  island showed "could not connect to the server" and nobody could sign in. This one talks to the
+  service again; if you were signed in before 2.4.4, you are signed in again without typing anything.
+- **A test build no longer signs you out.** A build made for a developer's own service keeps its
+  own sign-in, apart from yours.
+- **The site keeps you signed in.** "Keep me signed in" is on from the start, and opening your
+  account from the island stays signed in too. Before, a sign-in lasted only as long as one tab.
+
 ## 2.4.4 — 2026-12-07 · A steadier Bridge
 
 - **Connects at home, whatever the relay does.** With "from far away" on, the island's code now
