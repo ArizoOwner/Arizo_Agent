@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.4.4 — 2026-12-07 · A steadier Bridge
+
+- **Connects at home, whatever the relay does.** With "from far away" on, the island's code now
+  also carries this PC's address on your Wi-Fi. On the same Wi-Fi the phone app goes straight to
+  the PC (Chrome on Android asks once to find devices on your network); the relay is only for when
+  you are away.
+- **No more long "connecting…".** The phone asks the Wi-Fi and the relay at once and takes the
+  first that answers. When the PC cannot be reached, the app says so in a few seconds instead of
+  waiting most of a minute, and it connects by itself as soon as the PC is back.
+- **The PC returns to its relay faster.** After its VPN or internet drops, the PC notices within
+  25 seconds (it took up to 70) and tries again every 15 seconds at most (it was a minute).
+- **The relay answers for an absent PC.** A phone that asks while the PC is out of its room is
+  told at once. Your Cloudflare relay updates itself the first time this version starts.
+
 ## 2.4.3 — 2026-12-02 · Claude's own controls, on the phone
 
 - **Model, effort and mode, in plain sight.** Every Claude Code chat on the phone now shows three
