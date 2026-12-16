@@ -8,7 +8,7 @@
 
 **English** · [فارسی](README.fa.md)
 
-**Arizo-Agent is a free Dynamic Island for Windows 10 and 11.** It translates anything, plays your music, follows your football team, watches your crypto prices, shows your game's FPS and links your phone — while a little robot named **Ari** keeps you company. Download it free from [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
+**Arizo-Agent is a free Dynamic Island for Windows 10 and 11, and a Windows AI agent you can reach from your phone.** It translates anything, plays your music, follows your football team, watches your crypto prices, shows your game's FPS and links your phone — while a little robot named **Ari** keeps you company. Download it free from [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
 
 <a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="What's new in 2.2: Game Mode"></a>
 
