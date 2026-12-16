@@ -1,14 +1,14 @@
 <div align="center" dir="rtl">
 
-<a href="https://arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
 
-[![وب‌سایت](https://img.shields.io/badge/website-arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoteam.ir)
+[![وب‌سایت](https://img.shields.io/badge/website-arizoagent.arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoagent.arizoteam.ir)
 [![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&color=22d3ee&labelColor=05040d&label=latest)](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e879f9?style=for-the-badge&logo=windows&logoColor=white&labelColor=05040d)
 
 [English](README.md) · **فارسی**
 
-**یک «داینامیک آیلند» برای دسکتاپ ویندوز.** هر متنی را ترجمه می‌کند، موسیقی‌تان را پخش می‌کند، تیم فوتبال‌تان را دنبال می‌کند، قیمت ارز دیجیتال را زنده نشان می‌دهد، FPS بازی‌تان را می‌گوید و گوشی‌تان را وصل می‌کند — و رباتی کوچک به نام **آری** همراه‌تان است.
+**آریزو ایجنت (Arizo-Agent) یک «داینامیک آیلند» رایگان برای ویندوز ۱۰ و ۱۱ است.** هر متنی را ترجمه می‌کند، موسیقی‌تان را پخش می‌کند، تیم فوتبال‌تان را دنبال می‌کند، قیمت ارز دیجیتال را زنده نشان می‌دهد، FPS بازی‌تان را می‌گوید و گوشی‌تان را وصل می‌کند — و رباتی کوچک به نام **آری** همراه‌تان است. دانلود رایگان از [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
 
 <a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="تازه‌های ۲٫۲: Game Mode"></a>
 
@@ -100,11 +100,11 @@
 
 🪟 ویندوز ۱۰ و ۱۱ &nbsp;·&nbsp; 🌐 فارسی و English &nbsp;·&nbsp; 🔒 بدون تلمتری — کلیدهای شما روی کامپیوتر خودتان می‌ماند &nbsp;·&nbsp; 🛰️ رله‌ی خودتان، رمزشده از دو سر
 
-<a href="https://arizoteam.ir"><img src="media/download-v3-fa.svg" width="100%" alt="arizoteam.ir"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/download-v3-fa.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
 
-دانلود، معرفی کامل قابلیت‌ها و اخبار در **[arizoteam.ir](https://arizoteam.ir)**.
+دانلود، معرفی کامل قابلیت‌ها و اخبار در **[arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir)**.
 
-<a href="https://arizoteam.ir"><img src="media/footer-v3.svg" width="100%" alt="arizoteam.ir"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/footer-v3.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
 
 <sub>© ۲۰۲۶ ArizoTeam. همه‌ی حقوق محفوظ است. آریزو ایجنت نرم‌افزاری اختصاصی است؛ [LICENSE](LICENSE) را ببینید.</sub>
 

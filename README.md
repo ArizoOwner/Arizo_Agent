@@ -1,14 +1,14 @@
 <div align="center">
 
-<a href="https://arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
 
-[![Website](https://img.shields.io/badge/website-arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoteam.ir)
+[![Website](https://img.shields.io/badge/website-arizoagent.arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoagent.arizoteam.ir)
 [![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&color=22d3ee&labelColor=05040d&label=latest)](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e879f9?style=for-the-badge&logo=windows&logoColor=white&labelColor=05040d)
 
 **English** · [فارسی](README.fa.md)
 
-**A Dynamic Island for your Windows desktop.** It translates anything, plays your music, follows your football team, watches your crypto prices, shows your game's FPS and links your phone — while a little robot named **Ari** keeps you company.
+**Arizo-Agent is a free Dynamic Island for Windows 10 and 11.** It translates anything, plays your music, follows your football team, watches your crypto prices, shows your game's FPS and links your phone — while a little robot named **Ari** keeps you company. Download it free from [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
 
 <a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="What's new in 2.2: Game Mode"></a>
 
@@ -100,11 +100,11 @@
 
 🪟 Windows 10 & 11 &nbsp;·&nbsp; 🌐 English & فارسی &nbsp;·&nbsp; 🔒 No telemetry — your keys stay on your PC &nbsp;·&nbsp; 🛰️ Your own relay, sealed end to end
 
-<a href="https://arizoteam.ir"><img src="media/download-v3-en.svg" width="100%" alt="arizoteam.ir"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/download-v3-en.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
 
-Downloads, the full feature tour and news live on **[arizoteam.ir](https://arizoteam.ir)**.
+Downloads, the full feature tour and news live on **[arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir)**.
 
-<a href="https://arizoteam.ir"><img src="media/footer-v3.svg" width="100%" alt="arizoteam.ir"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/footer-v3.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
 
 <sub>© 2026 ArizoTeam. All rights reserved. Arizo-Agent is proprietary software; see [LICENSE](LICENSE).</sub>
 
