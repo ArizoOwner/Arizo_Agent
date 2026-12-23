@@ -10,23 +10,22 @@
 
 **Arizo-Agent is a free Dynamic Island for Windows 10 and 11, and a Windows AI agent you can reach from your phone.** It translates anything, plays your music, follows your football team, watches your crypto prices, shows your game's FPS and links your phone — while a little robot named **Ari** keeps you company. Download it free from [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
 
-<a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="What's new in 2.2: Game Mode"></a>
+<a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="What's new in 2.5"></a>
 
 </div>
 
 <div>
 
-### What's new in 2.4
+### What's new in 2.5
 
-- **Your PC in your pocket:** the phone is the PC's touchpad and keyboard, shows its Windows notifications and your messenger, and tells Ari what to do by voice
-- **Arizo for your phone:** an app to install from [the site](https://arizoagent.arizoteam.ir/pwa/): your account, your computers, support, and the whole Bridge inside the app after one scan
-- **A messenger in the island:** pick your `@id` on the site, find friends and chat live; photos, files, reactions and emoji, all end-to-end encrypted
-- **Game Mode:** when a game fills the screen, Ari powers up and the island shows FPS, CPU, GPU and temperature beside him; a hotkey opens a tool overlay, and nothing pops up while you play
-- **A real FPS counter,** read the way Xbox Game Bar reads it, and CPU and GPU numbers that match Task Manager
-- **A calm new entrance** with its own soundtrack, and numbers in the size and colour you pick
-- **Your account, everywhere:** e-mail or Google, free days, then a plan paid in TON
+- **Your PC's screen on the phone:** the Remote tab shows the screen live, and a tap on it clicks there
+- **More of the PC in your hand:** media and volume keys, shortcuts, Keep Awake, and lock, sleep or a shutdown timer
+- **Antigravity and Claude Code from the phone:** chat with the AI on your PC, see every tool it runs, and allow or deny each step
+- **Arizo for your phone:** an app to install from [the site](https://arizoagent.arizoteam.ir/pwa/), in English and Persian, with your account and the whole Connect tab after one scan
+- **A messenger in the island:** pick your `@id` on the site and chat live with friends, end-to-end encrypted
+- **Game Mode:** FPS, CPU, GPU and temperature beside Ari while you play, and nothing pops up
 
-[**Download 2.4.5 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
+[**Download 2.5.0 →**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 
 </div>
 
@@ -86,9 +85,9 @@
 </td>
 <td width="50%" valign="top">
 
-<img src="media/phone-en.gif" width="100%" alt="The Bridge">
+<img src="media/phone-en.gif" width="100%" alt="Connect">
 
-**The Bridge**<br>Files and text with your phone, from home or from anywhere through your own relay.
+**Connect**<br>Files and text with your phone, from home or from anywhere through your own relay.
 
 </td>
 </tr>
