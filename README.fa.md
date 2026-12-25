@@ -2,6 +2,8 @@
 
 <a href="https://arizoagent.arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
 
+<a href="https://arizoteam.ir"><img src="media/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
+
 [![وب‌سایت](https://img.shields.io/badge/website-arizoagent.arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoagent.arizoteam.ir)
 [![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&color=22d3ee&labelColor=05040d&label=latest)](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e879f9?style=for-the-badge&logo=windows&logoColor=white&labelColor=05040d)
