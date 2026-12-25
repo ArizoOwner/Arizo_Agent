@@ -1,39 +1,29 @@
 <div align="center" dir="rtl">
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/hero-v3.svg" width="100%" alt="Arizo-Agent: a Dynamic Island for Windows, with a little robot named Ari"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/hero-fa.webp" width="100%" alt="آریزو ایجنت"></a>
 
 <a href="https://arizoteam.ir"><img src="media/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
 
-[![وب‌سایت](https://img.shields.io/badge/website-arizoagent.arizoteam.ir-6d5cff?style=for-the-badge&labelColor=05040d)](https://arizoagent.arizoteam.ir)
-[![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&color=22d3ee&labelColor=05040d&label=latest)](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-e879f9?style=for-the-badge&logo=windows&logoColor=white&labelColor=05040d)
+[![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Agent?style=for-the-badge&labelColor=0b1222&color=a78bfa&label=release)](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
+![platform: Windows 10 | 11](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-a78bfa?style=for-the-badge&labelColor=0b1222)
+![built with: Tauri](https://img.shields.io/badge/built%20with-Tauri-a78bfa?style=for-the-badge&labelColor=0b1222&logo=tauri&logoColor=white)
+[![license: proprietary](https://img.shields.io/badge/license-proprietary-a78bfa?style=for-the-badge&labelColor=0b1222)](LICENSE)
 
 [English](README.md) · **فارسی**
 
-**آریزو ایجنت (Arizo-Agent) یک «داینامیک آیلند» (Windows Dynamic Island) رایگان برای ویندوز ۱۰ و ۱۱ است، و ایجنت هوش مصنوعی ویندوز که از گوشی هم در دسترس است.** هر متنی را ترجمه می‌کند، موسیقی‌تان را پخش می‌کند، تیم فوتبال‌تان را دنبال می‌کند، قیمت ارز دیجیتال را زنده نشان می‌دهد، FPS بازی‌تان را می‌گوید و گوشی‌تان را وصل می‌کند — و رباتی کوچک به نام **آری** همراه‌تان است. دانلود رایگان از [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
+**آریزو ایجنت (Arizo-Agent) یک «داینامیک آیلند» (Windows Dynamic Island) رایگان برای ویندوز ۱۰ و ۱۱ است، و ایجنت هوش مصنوعی ویندوز که از گوشی هم در دسترس است.**
 
-<a href="https://github.com/ArizoOwner/Arizo_Agent/releases/latest"><img src="media/new-v3.svg" width="100%" alt="تازه‌های ۲٫۵"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/button-fa.webp" height="56" alt="دانلود یا باز کردن آریزو ایجنت"></a>
 
 </div>
 
 <div dir="rtl">
 
-### تازه‌های ۲٫۵
+## معرفی
 
-- **صفحه‌ی کامپیوتر روی گوشی:** تب «ریموت» صفحه را زنده نشان می‌دهد و با لمس روی آن همان‌جا کلیک می‌شود
-- **کامپیوتر بیشتر در دست شما:** دکمه‌های پخش و صدا، میان‌برها، بیدار نگه داشتن، و قفل، خواب یا تایمر خاموشی
-- **Antigravity و Claude Code از گوشی:** با هوش مصنوعی کامپیوترتان چت کنید، هر ابزاری که اجرا می‌کند را ببینید و هر قدم را تأیید یا رد کنید
-- **آریزو برای گوشی:** برنامه‌ای برای نصب از [سایت](https://arizoagent.arizoteam.ir/pwa/)، به فارسی و انگلیسی، با حساب شما و همه‌ی تب «اتصال» بعد از یک اسکن
-- **پیام‌رسان در جزیره:** `@id` خودتان را در سایت بگیرید و با دوستان زنده چت کنید، رمزشده از دو سر
-- **گیم مود:** FPS، CPU، GPU و دما کنار آری هنگام بازی، بدون هیچ اعلان مزاحم
+هر متنی را ترجمه می‌کند، موسیقی‌تان را پخش می‌کند، تیم فوتبال‌تان را دنبال می‌کند، قیمت ارز دیجیتال را زنده نشان می‌دهد، FPS بازی‌تان را می‌گوید و گوشی‌تان را وصل می‌کند — و رباتی کوچک به نام **آری** همراه‌تان است. دانلود رایگان از [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir).
 
-[**دانلود ۲٫۵٫۰ ←**](https://github.com/ArizoOwner/Arizo_Agent/releases/latest)
-
-</div>
-
-<div align="center" dir="rtl">
-
-<img src="media/sec-see.svg" width="100%" alt="See it move">
+## نمای برنامه
 
 <table>
 <tr>
@@ -95,18 +85,37 @@
 </tr>
 </table>
 
-<img src="media/sec-all.svg" width="100%" alt="Everything in one island">
+## امکانات
 
 <img src="media/grid-v3.svg" width="100%" alt="Translate, Game Mode, Spotify, football, crypto, the Bridge and more, in one island">
 
-🪟 ویندوز ۱۰ و ۱۱ &nbsp;·&nbsp; 🌐 فارسی و English &nbsp;·&nbsp; 🔒 بدون تلمتری — کلیدهای شما روی کامپیوتر خودتان می‌ماند &nbsp;·&nbsp; 🛰️ رله‌ی خودتان، رمزشده از دو سر
+- رابط فارسی و انگلیسی
+- بدون تلمتری: کلیدهای شما روی کامپیوتر خودتان می‌ماند
+- رله‌ی خودتان، رمزشده از دو سر
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/download-v3-fa.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
+## تازه‌های ۲٫۵
 
-دانلود، معرفی کامل قابلیت‌ها و اخبار در **[arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir)**.
+- **صفحه‌ی کامپیوتر روی گوشی:** تب «ریموت» صفحه را زنده نشان می‌دهد و با لمس روی آن همان‌جا کلیک می‌شود
+- **کامپیوتر بیشتر در دست شما:** دکمه‌های پخش و صدا، میان‌برها، بیدار نگه داشتن، و قفل، خواب یا تایمر خاموشی
+- &rlm;**Antigravity و Claude Code از گوشی:** با هوش مصنوعی کامپیوترتان چت کنید، هر ابزاری که اجرا می‌کند را ببینید و هر قدم را تأیید یا رد کنید
+- **آریزو برای گوشی:** برنامه‌ای برای نصب از [سایت](https://arizoagent.arizoteam.ir/pwa/)، به فارسی و انگلیسی، با حساب شما و همه‌ی تب «اتصال» بعد از یک اسکن
+- **پیام‌رسان در جزیره:** <code dir="ltr">@id</code> خودتان را در سایت بگیرید و با دوستان زنده چت کنید، رمزشده از دو سر
+- **گیم مود:** FPS، CPU، GPU و دما کنار آری هنگام بازی، بدون هیچ اعلان مزاحم
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/footer-v3.svg" width="100%" alt="arizoagent.arizoteam.ir"></a>
+## شروع
 
-<sub>© ۲۰۲۶ ArizoTeam. همه‌ی حقوق محفوظ است. آریزو ایجنت نرم‌افزاری اختصاصی است؛ [LICENSE](LICENSE) را ببینید.</sub>
+نسخه‌ی نصبی یا پرتابل را از [آخرین انتشار](https://github.com/ArizoOwner/Arizo_Agent/releases/latest) برای ویندوز ۱۰ یا ۱۱ بگیرید. معرفی کامل قابلیت‌ها و اخبار در [arizoagent.arizoteam.ir](https://arizoagent.arizoteam.ir) است.
+
+## مجوز
+
+آریزو ایجنت نرم‌افزاری اختصاصی است؛ [LICENSE](LICENSE) را ببینید.
+
+</div>
+
+<div align="center" dir="rtl">
+
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+
+<sub>© ۲۰۲۶ آریزو تیم. همه‌ی حقوق محفوظ است.</sub>
 
 </div>
