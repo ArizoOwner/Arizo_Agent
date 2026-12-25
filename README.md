@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/hero-en.webp" width="100%" alt="Arizo Agent"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/hero-en.svg" width="100%" alt="Arizo Agent"></a>
 
 <a href="https://arizoteam.ir"><img src="media/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
 
@@ -13,7 +13,7 @@
 
 **Arizo-Agent is a free Dynamic Island for Windows 10 and 11, and a Windows AI agent you can reach from your phone.**
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/button-en.webp" height="56" alt="Get Arizo Agent"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/button-en.svg" height="56" alt="Get Arizo Agent"></a>
 
 </div>
 
@@ -110,7 +110,7 @@ Arizo-Agent is proprietary software; see [LICENSE](LICENSE).
 
 <div align="center">
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>© 2026 Arizo Team. All rights reserved.</sub>
 

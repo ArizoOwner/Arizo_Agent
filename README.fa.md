@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/hero-fa.webp" width="100%" alt="آریزو ایجنت"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/hero-fa.svg" width="100%" alt="آریزو ایجنت"></a>
 
 <a href="https://arizoteam.ir"><img src="media/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
 
@@ -13,7 +13,7 @@
 
 **آریزو ایجنت (Arizo-Agent) یک «داینامیک آیلند» (Windows Dynamic Island) رایگان برای ویندوز ۱۰ و ۱۱ است، و ایجنت هوش مصنوعی ویندوز که از گوشی هم در دسترس است.**
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/button-fa.webp" height="56" alt="دانلود یا باز کردن آریزو ایجنت"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/button-fa.svg" height="56" alt="دانلود یا باز کردن آریزو ایجنت"></a>
 
 </div>
 
@@ -114,7 +114,7 @@
 
 <div align="center" dir="rtl">
 
-<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://arizoagent.arizoteam.ir"><img src="media/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>© ۲۰۲۶ آریزو تیم. همه‌ی حقوق محفوظ است.</sub>
 
