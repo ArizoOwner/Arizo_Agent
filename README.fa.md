@@ -108,7 +108,7 @@
 
 ## مجوز
 
-آریزو ایجنت نرم‌افزاری اختصاصی است؛ [LICENSE](LICENSE) را ببینید.
+آریزو ایجنت نرم‌افزاری اختصاصی است؛ [LICENSE](LICENSE) را ببینید. آثار دیگران: [NOTICE](NOTICE.md) و [مجوزهایشان](THIRD-PARTY-LICENSES.txt).
 
 </div>
 

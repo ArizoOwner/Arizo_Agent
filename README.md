@@ -106,7 +106,7 @@ Download the installer or the portable version from the [latest release](https:/
 
 ## License
 
-Arizo-Agent is proprietary software; see [LICENSE](LICENSE).
+Arizo-Agent is proprietary software; see [LICENSE](LICENSE). Third-party works: [NOTICE](NOTICE.md) and [their licenses](THIRD-PARTY-LICENSES.txt).
 
 <div align="center">
 
